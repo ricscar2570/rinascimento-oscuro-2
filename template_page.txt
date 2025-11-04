@@ -1,0 +1,76 @@
+HEADER_TEMPLATE='<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TITLE_PLACEHOLDER - Rinascimento Oscuro</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='"'"'http://www.w3.org/2000/svg'"'"' viewBox='"'"'0 0 100 100'"'"'><text y='"'"'.9em'"'"' font-size='"'"'90'"'"'>🏰</text></svg>">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Salta al contenuto</a>
+    <header class="site-header">
+        <div class="header-content">
+            <h1 class="site-title">Rinascimento Oscuro</h1>
+            <p class="site-subtitle">Libro II: Guida del Master</p>
+        </div>
+        <nav class="header-nav"><a href="index.html">Home</a></nav>
+    </header>
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <aside class="sidebar">
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="index.html">🏠 Home</a></li>
+                <li><a href="parte1-arte-master.html">⚔️ Parte I</a></li>
+                <li><a href="parte2-frammenti.html">💀 Parte II</a></li>
+                <li><a href="parte3-campagne.html">🗺️ Parte III</a></li>
+                <li><a href="parte4-regole-avanzate.html">⚙️ Parte IV</a></li>
+                <li><a href="appendici.html">📚 Appendici</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <main class="main-content" id="main-content">
+        <div class="content-wrapper">
+            <nav class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span>BREADCRUMB_PLACEHOLDER</span>
+            </nav>
+            <header class="page-header">
+                <h1>HEADER_PLACEHOLDER</h1>
+                <p class="lead-paragraph">LEAD_PLACEHOLDER</p>
+            </header>
+            <hr class="separator">
+            <div class="content-body">'
+
+FOOTER_TEMPLATE='</div>
+            <hr class="separator">
+            <nav class="page-navigation">
+                <a href="PREV_LINK" class="nav-button prev">← PREV_TEXT</a>
+                <a href="NEXT_LINK" class="nav-button next">NEXT_TEXT →</a>
+            </nav>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; 2025 Rinascimento Oscuro. Tutti i diritti riservati.</p>
+    </footer>
+    <button class="scroll-to-top" aria-label="Torna su">↑</button>
+    <script src="js/main.js"></script>
+    <style>
+        .page-header{text-align:center;margin:2rem 0 3rem 0;padding:2rem;background:linear-gradient(135deg,var(--blood-red-dark) 0%,var(--blood-red) 100%);border-radius:12px;color:var(--gold-light)}
+        .page-header h1{color:var(--gold-light);margin:0 0 1rem 0;text-shadow:2px 2px 4px var(--shadow-heavy)}
+        .page-header .lead-paragraph{color:var(--parchment-light);font-size:1.25rem;margin:0}
+        .chapter-section{margin:3rem 0;padding:2rem;background:var(--parchment);border-left:5px solid var(--gold);border-radius:8px}
+        .chapter-title,.part-title{border-bottom:3px double var(--gold);padding-bottom:1rem}
+        .strong-text{font-weight:700;color:var(--blood-red-dark)}
+        .table-container{margin:2rem 0;overflow-x:auto}
+        .ascii-table{background:var(--parchment-dark);padding:1.5rem;border:2px solid var(--gold-dark);border-radius:8px;font-family:var(--font-mono);font-size:0.9rem;line-height:1.4;overflow-x:auto;color:var(--ink-black)}
+        .page-navigation{display:flex;justify-content:space-between;gap:1rem;margin:3rem 0 2rem 0}
+        .nav-button{padding:1rem 2rem;background:var(--blood-red);color:var(--gold-light);text-decoration:none;font-family:var(--font-display);font-weight:700;border-radius:8px;transition:all 0.3s ease;flex:1;text-align:center}
+        .nav-button:hover{background:var(--blood-red-dark);transform:translateY(-2px);box-shadow:0 4px 12px var(--shadow)}
+        .nav-button.prev{background:var(--gold);color:var(--ink-black)}
+        .nav-button.prev:hover{background:var(--gold-dark)}
+        @media(max-width:768px){.page-navigation{flex-direction:column}}
+    </style>
+</body>
+</html>'

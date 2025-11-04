@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rinascimento Oscuro - Libro II: Guida del Master. Manuale professionale per masterare horror investigativo nel Rinascimento italiano.">
+    <meta name="keywords" content="GDR, gioco di ruolo, Rinascimento, horror, Lovecraft, Italia, 1503, Master, guida">
+    <meta name="author" content="Rinascimento Oscuro">
+    <title>Rinascimento Oscuro - Libro II: Guida del Master</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏰</text></svg>">
+</head>
+<body>
+    
+    <!-- SKIP LINK for accessibility -->
+    <a href="#main-content" class="skip-link">Salta al contenuto</a>
+    
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-content">
+            <h1 class="site-title">Rinascimento Oscuro</h1>
+            <p class="site-subtitle">Libro II: Guida del Master</p>
+        </div>
+        <nav class="header-nav">
+            <a href="index.html" class="nav-link active">Home</a>
+        </nav>
+    </header>
+    
+    <!-- MOBILE MENU TOGGLE -->
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="sidebar">
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="index.html" class="active">🏠 Home</a></li>
+                <li><a href="#introduzione">📖 Introduzione</a></li>
+                <li>
+                    <a href="parte1-arte-master.html">⚔️ Parte I: L'Arte del Master</a>
+                    <ul>
+                        <li><a href="parte1-arte-master.html#cap1">Cap. 1: Prepararsi alla Sessione</a></li>
+                        <li><a href="parte1-arte-master.html#cap2">Cap. 2: Gestire il Tavolo</a></li>
+                        <li><a href="parte1-arte-master.html#cap3">Cap. 3: Improvvisare con Stile</a></li>
+                        <li><a href="parte1-arte-master.html#cap4">Cap. 4: Creare Atmosfera</a></li>
+                        <li><a href="parte1-arte-master.html#cap5">Cap. 5: Gestire Corruzione</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="parte2-frammenti.html">💀 Parte II: I 50 Frammenti di Alhazred</a>
+                    <ul>
+                        <li><a href="parte2-frammenti.html#intro">Introduzione ai Frammenti</a></li>
+                        <li><a href="parte2-frammenti.html#lista">Lista Completa Frammenti</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="parte3-campagne.html">🗺️ Parte III: Costruire Campagne</a>
+                    <ul>
+                        <li><a href="parte3-campagne.html#cap6">Cap. 6: Anatomia di un Mistero</a></li>
+                        <li><a href="parte3-campagne.html#cap7">Cap. 7: Campagna Veneziana</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="parte4-regole-avanzate.html">⚙️ Parte IV: Regole Avanzate</a>
+                    <ul>
+                        <li><a href="parte4-regole-avanzate.html#cap8">Cap. 8: Regole Opzionali</a></li>
+                        <li><a href="parte4-regole-avanzate.html#cap9">Cap. 9: Tabelle Random</a></li>
+                        <li><a href="parte4-regole-avanzate.html#cap10">Cap. 10: Conversione Sistemi</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="appendici.html">📚 Appendici</a>
+                    <ul>
+                        <li><a href="appendici.html#glossario">App. A: Glossario</a></li>
+                        <li><a href="appendici.html#bibliografia">App. B: Bibliografia</a></li>
+                        <li><a href="appendici.html#schede">App. C: Schede Stampabili</a></li>
+                        <li><a href="appendici.html#quick-ref">App. D: Quick Reference</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+    
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="main-content">
+        
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-title-main">Rinascimento Oscuro</span>
+                    <span class="hero-title-sub">Libro II: Guida del Master</span>
+                </h1>
+                <p class="hero-tagline">
+                    L'arte di masterare horror investigativo nel cuore del Rinascimento italiano
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">9.556</span>
+                        <span class="stat-label">Righe</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">45</span>
+                        <span class="stat-label">Tabelle</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50</span>
+                        <span class="stat-label">Frammenti di Alhazred</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">Parti</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="content-wrapper">
+            
+            <!-- INTRODUZIONE -->
+            <section id="introduzione" class="content-section">
+                <h2>Introduzione</h2>
+                
+                <div class="intro-box">
+                    <p class="lead-paragraph">
+                        Hai letto il <strong>Libro I</strong>. Hai masterato almeno una sessione. 
+                        Ora sei pronto per approfondire.
+                    </p>
+                </div>
+                
+                <div class="two-column-layout">
+                    <div class="column">
+                        <h3 class="blood-text">Questo libro NON è:</h3>
+                        <ul>
+                            <li>Una ripetizione delle regole base (quelle sono nel Libro I)</li>
+                            <li>Un manuale da leggere sequenzialmente dall'inizio alla fine</li>
+                            <li>Una serie di prescrizioni rigide su "come si deve fare"</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="column">
+                        <h3 class="gold-text">Questo libro È:</h3>
+                        <ul>
+                            <li>Una <strong>cassetta degli attrezzi</strong> per Master esperti</li>
+                            <li>Una raccolta di tecniche, trucchi, e soluzioni a problemi comuni</li>
+                            <li>Una fonte di ispirazione attraverso i <strong>50 Frammenti di Alhazred</strong></li>
+                            <li>Una campagna completa che puoi usare o saccheggiare per parti</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <hr class="separator">
+                
+                <h3>Come usare questo manuale</h3>
+                <div class="usage-grid">
+                    <div class="usage-card">
+                        <div class="usage-icon">📚</div>
+                        <h4>Parte I</h4>
+                        <p>Leggi l'<strong>Arte del Master</strong> se è la tua prima volta con Rinascimento Oscuro</p>
+                    </div>
+                    
+                    <div class="usage-card">
+                        <div class="usage-icon">💀</div>
+                        <h4>Parte II</h4>
+                        <p>Consulta i <strong>Frammenti</strong> quando hai bisogno di ispirazione veloce</p>
+                    </div>
+                    
+                    <div class="usage-card">
+                        <div class="usage-icon">🗺️</div>
+                        <h4>Parte III</h4>
+                        <p>Usa la <strong>Campagna Veneziana</strong> come struttura o giocala direttamente</p>
+                    </div>
+                    
+                    <div class="usage-card">
+                        <div class="usage-icon">⚙️</div>
+                        <h4>Parte IV</h4>
+                        <p>Implementa le <strong>Regole Avanzate</strong> solo quando il tuo gruppo è pronto</p>
+                    </div>
+                </div>
+                
+                <hr class="separator">
+                
+                <h3>Livello di esperienza richiesto</h3>
+                <div class="experience-levels">
+                    <div class="exp-level">
+                        <span class="exp-badge badge-minimum">Minimo</span>
+                        <p>3-5 sessioni giocate come Master (qualsiasi GDR)</p>
+                    </div>
+                    <div class="exp-level">
+                        <span class="exp-badge badge-ideal">Ideale</span>
+                        <p>10+ sessioni, familiarità con horror investigativo</p>
+                    </div>
+                    <div class="exp-level">
+                        <span class="exp-badge badge-recommended">Consigliato</span>
+                        <p>Almeno 1 sessione di Rinascimento Oscuro già masterata</p>
+                    </div>
+                </div>
+                
+                <div class="call-to-action">
+                    <p class="cta-text">Ora, al lavoro.</p>
+                    <a href="parte1-arte-master.html" class="cta-button">
+                        Inizia: Parte I →
+                    </a>
+                </div>
+            </section>
+            
+            <hr class="separator">
+            
+            <!-- PANORAMICA CONTENUTI -->
+            <section id="contenuti" class="content-section">
+                <h2>Panoramica dei Contenuti</h2>
+                
+                <div class="parts-overview">
+                    
+                    <!-- PARTE I -->
+                    <article class="part-card">
+                        <div class="part-header">
+                            <span class="part-number">Parte I</span>
+                            <h3>L'Arte del Master</h3>
+                        </div>
+                        <div class="part-content">
+                            <p class="part-description">
+                                <strong>5 capitoli</strong> che coprono tutto ciò che serve per masterare 
+                                con successo: dalla preparazione della sessione alla gestione dell'atmosfera horror, 
+                                dall'improvvisazione alla gestione narrativa della Corruzione.
+                            </p>
+                            <ul class="part-chapters">
+                                <li><strong>Cap. 1:</strong> Prepararsi alla Sessione - Checklist, improvvisazione, preparazione elastica</li>
+                                <li><strong>Cap. 2:</strong> Gestire il Tavolo - Leggere il gruppo, pacing, gestire conflitti</li>
+                                <li><strong>Cap. 3:</strong> Improvvisare con Stile - PNG al volo, descrizioni evocative</li>
+                                <li><strong>Cap. 4:</strong> Creare Atmosfera - Horror cosmico, tensione, set pieces</li>
+                                <li><strong>Cap. 5:</strong> Gestire Corruzione - Narrativa della degradazione</li>
+                            </ul>
+                            <a href="parte1-arte-master.html" class="part-link">Esplora Parte I →</a>
+                        </div>
+                    </article>
+                    
+                    <!-- PARTE II -->
+                    <article class="part-card">
+                        <div class="part-header">
+                            <span class="part-number">Parte II</span>
+                            <h3>I 50 Frammenti di Alhazred</h3>
+                        </div>
+                        <div class="part-content">
+                            <p class="part-description">
+                                <strong>50 artefatti maledetti</strong> derivanti dal corpo del poeta pazzo Abdul Alhazred. 
+                                Ogni frammento è un mistero pronto all'uso: poteri straordinari, corruzione garantita, 
+                                conseguenze narrative devastanti.
+                            </p>
+                            <div class="fragments-preview">
+                                <div class="fragment-example">
+                                    <h4>🦴 L'Osso della Parola Dimenticata</h4>
+                                    <p><em>"Chi lo possiede può pronunciare nomi che non dovrebbero essere detti..."</em></p>
+                                </div>
+                                <div class="fragment-example">
+                                    <h4>👁️ L'Occhio che Vede Oltre</h4>
+                                    <p><em>"La vista si estende dove la sanità non dovrebbe arrivare..."</em></p>
+                                </div>
+                                <div class="fragment-example">
+                                    <h4>🫀 Il Cuore che Ricorda</h4>
+                                    <p><em>"Batte con ritmi che precedono l'umanità..."</em></p>
+                                </div>
+                            </div>
+                            <a href="parte2-frammenti.html" class="part-link">Scopri i Frammenti →</a>
+                        </div>
+                    </article>
+                    
+                    <!-- PARTE III -->
+                    <article class="part-card">
+                        <div class="part-header">
+                            <span class="part-number">Parte III</span>
+                            <h3>Costruire Misteri e Campagne</h3>
+                        </div>
+                        <div class="part-content">
+                            <p class="part-description">
+                                <strong>Anatomia del mistero investigativo</strong> e una <strong>campagna completa</strong> 
+                                ambientata a Venezia nel 1503. Impara a costruire indagini coinvolgenti e gioca 
+                                "Il Mercante di Venezia Oscura", 8 sessioni di horror rinascimentale.
+                            </p>
+                            <ul class="part-chapters">
+                                <li><strong>Cap. 6:</strong> Anatomia di un Mistero - Struttura 3 atti, indizi, twist</li>
+                                <li><strong>Cap. 7:</strong> Il Mercante di Venezia Oscura - Campagna completa 8 sessioni</li>
+                            </ul>
+                            <div class="campaign-teaser">
+                                <p class="teaser-text">
+                                    <strong>Venezia, 1503.</strong> I canali celano segreti più profondi della laguna. 
+                                    Un mercante scomparso. Una maschera antica. Un culto che venera ciò che dorme nelle acque...
+                                </p>
+                            </div>
+                            <a href="parte3-campagne.html" class="part-link">Costruisci Misteri →</a>
+                        </div>
+                    </article>
+                    
+                    <!-- PARTE IV -->
+                    <article class="part-card">
+                        <div class="part-header">
+                            <span class="part-number">Parte IV</span>
+                            <h3>Regole Avanzate e Strumenti</h3>
+                        </div>
+                        <div class="part-content">
+                            <p class="part-description">
+                                <strong>Regole opzionali</strong> per gruppi esperti, <strong>30 tabelle random</strong> 
+                                per improvvisazione veloce, e guide per <strong>convertire</strong> contenuti da altri sistemi 
+                                (Pathfinder, Call of Cthulhu, D&D 5e).
+                            </p>
+                            <ul class="part-chapters">
+                                <li><strong>Cap. 8:</strong> Regole Avanzate - Combattimento tattico, magia rituale, follia</li>
+                                <li><strong>Cap. 9:</strong> Tabelle Random - Generatori procedurali per ogni situazione</li>
+                                <li><strong>Cap. 10:</strong> Conversione Sistemi - Adatta contenuti da altri GDR</li>
+                            </ul>
+                            <div class="tables-showcase">
+                                <span class="table-badge">30 Tabelle Random</span>
+                                <span class="table-badge">11 Quick Reference</span>
+                                <span class="table-badge">45 Tabelle Totali</span>
+                            </div>
+                            <a href="parte4-regole-avanzate.html" class="part-link">Esplora Strumenti →</a>
+                        </div>
+                    </article>
+                    
+                </div>
+            </section>
+            
+            <hr class="separator">
+            
+            <!-- APPENDICI -->
+            <section id="appendici-overview" class="content-section">
+                <h2>Appendici</h2>
+                
+                <div class="appendices-grid">
+                    <div class="appendix-card">
+                        <h3>📖 Appendice A: Glossario</h3>
+                        <p>Termini del Rinascimento, occulti, e specifici del gioco. Dall'alchimia alla Cabala, dal Concilio di Trento alle Sfere Celesti.</p>
+                        <a href="appendici.html#glossario">Consulta →</a>
+                    </div>
+                    
+                    <div class="appendix-card">
+                        <h3>📚 Appendice B: Bibliografia</h3>
+                        <p>Fonti storiche, Lovecraft, ispirazioni letterarie e cinematografiche. Per approfondire il Rinascimento oscuro.</p>
+                        <a href="appendici.html#bibliografia">Esplora →</a>
+                    </div>
+                    
+                    <div class="appendix-card">
+                        <h3>📄 Appendice C: Schede Stampabili</h3>
+                        <p>Schede personaggio, tracker Corruzione, handouts per giocatori. Tutto pronto da stampare.</p>
+                        <a href="appendici.html#schede">Scarica →</a>
+                    </div>
+                    
+                    <div class="appendix-card highlight">
+                        <h3>⚡ Appendice D: Quick Reference</h3>
+                        <p><strong>11 tabelle essenziali</strong> per consultazione veloce al tavolo: azioni, difficoltà, corruzione, combattimento, investigazione.</p>
+                        <a href="appendici.html#quick-ref" class="highlight-link">Accesso Rapido →</a>
+                    </div>
+                </div>
+            </section>
+            
+            <hr class="separator">
+            
+            <!-- CTA FINALE -->
+            <section class="final-cta">
+                <h2 class="text-center">Pronto a Masterare?</h2>
+                <p class="text-center lead-paragraph">
+                    Immergiti nel Rinascimento più oscuro. Scopri i segreti che Leonardo non dipinse, 
+                    le formule che Paracelso nascose, le verità che la Chiesa condannò.
+                </p>
+                <div class="cta-buttons">
+                    <a href="parte1-arte-master.html" class="cta-button primary">
+                        Inizia da Parte I
+                    </a>
+                    <a href="parte2-frammenti.html" class="cta-button secondary">
+                        Vai ai Frammenti
+                    </a>
+                    <a href="appendici.html#quick-ref" class="cta-button tertiary">
+                        Quick Reference
+                    </a>
+                </div>
+            </section>
+            
+        </div>
+    </main>
+    
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2025 Rinascimento Oscuro. Tutti i diritti riservati.</p>
+        <p class="footer-tagline">
+            <em>"Nel cuore del Rinascimento, l'oscurità attende."</em>
+        </p>
+    </footer>
+    
+    <!-- SCROLL TO TOP -->
+    <button class="scroll-to-top" aria-label="Torna su">↑</button>
+    
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+    
+    <style>
+        /* === HERO SECTION === */
+        .hero-section {
+            background: linear-gradient(135deg, var(--blood-red-dark) 0%, var(--blood-red) 50%, var(--blood-red-dark) 100%);
+            margin: -3rem -3rem 3rem -3rem;
+            padding: 4rem 3rem;
+            text-align: center;
+            box-shadow: 0 8px 30px var(--shadow-heavy);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-title-main {
+            display: block;
+            font-size: 4rem;
+            font-weight: 900;
+            color: var(--gold-light);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+            text-shadow: 3px 3px 8px var(--shadow-heavy);
+        }
+        
+        .hero-title-sub {
+            display: block;
+            font-size: 1.75rem;
+            font-weight: 400;
+            color: var(--parchment);
+            letter-spacing: 0.15em;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-tagline {
+            font-size: 1.25rem;
+            color: var(--parchment-light);
+            font-style: italic;
+            margin: 2rem 0 3rem 0;
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .stat {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--gold);
+            font-family: var(--font-display);
+            text-shadow: 2px 2px 4px var(--shadow-heavy);
+        }
+        
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--parchment);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-top: 0.5rem;
+        }
+        
+        /* === INTRO BOX === */
+        .intro-box {
+            background: linear-gradient(135deg, var(--parchment-dark) 0%, var(--parchment) 100%);
+            padding: 2rem;
+            border-left: 5px solid var(--gold);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px var(--shadow);
+            margin: 2rem 0;
+        }
+        
+        .lead-paragraph {
+            font-size: 1.35rem;
+            line-height: 1.8;
+            color: var(--ink-black);
+            margin: 0;
+        }
+        
+        /* === TWO COLUMN LAYOUT === */
+        .two-column-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            .two-column-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .column {
+            background: var(--parchment);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 2px solid var(--gold-dark);
+        }
+        
+        /* === USAGE GRID === */
+        .usage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .usage-card {
+            background: var(--parchment);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 2px solid var(--gold-dark);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .usage-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px var(--shadow);
+        }
+        
+        .usage-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .usage-card h4 {
+            color: var(--blood-red);
+            margin: 0.5rem 0;
+        }
+        
+        .usage-card p {
+            margin: 0;
+            font-size: 0.95rem;
+            text-align: center;
+        }
+        
+        /* === EXPERIENCE LEVELS === */
+        .experience-levels {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .exp-level {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: var(--parchment);
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--gold);
+        }
+        
+        .exp-badge {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            white-space: nowrap;
+        }
+        
+        .badge-minimum {
+            background: #ffeb3b;
+            color: #000;
+        }
+        
+        .badge-ideal {
+            background: #4caf50;
+            color: #fff;
+        }
+        
+        .badge-recommended {
+            background: #2196f3;
+            color: #fff;
+        }
+        
+        /* === CALL TO ACTION === */
+        .call-to-action {
+            text-align: center;
+            margin: 3rem 0;
+            padding: 2rem;
+            background: linear-gradient(135deg, var(--blood-red-dark) 0%, var(--blood-red) 100%);
+            border-radius: 8px;
+        }
+        
+        .cta-text {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--gold-light);
+            margin-bottom: 1.5rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: var(--gold);
+            color: var(--ink-black);
+            text-decoration: none;
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 1.125rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px var(--shadow);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px var(--shadow-heavy);
+            background: var(--gold-light);
+        }
+        
+        /* === PARTS OVERVIEW === */
+        .parts-overview {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .part-card {
+            background: var(--parchment);
+            border: 3px solid var(--gold-dark);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 20px var(--shadow);
+            transition: transform 0.3s ease;
+        }
+        
+        .part-card:hover {
+            transform: translateX(10px);
+        }
+        
+        .part-header {
+            background: linear-gradient(135deg, var(--blood-red) 0%, var(--blood-red-dark) 100%);
+            padding: 1.5rem 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .part-number {
+            font-size: 0.875rem;
+            font-weight: 700;
+            color: var(--gold-light);
+            background: rgba(0,0,0,0.3);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+        
+        .part-header h3 {
+            color: var(--gold-light);
+            margin: 0;
+            font-size: 1.75rem;
+        }
+        
+        .part-content {
+            padding: 2rem;
+        }
+        
+        .part-description {
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+            color: var(--ink-gray);
+        }
+        
+        .part-chapters {
+            list-style: none;
+            padding: 0;
+            margin: 1.5rem 0;
+        }
+        
+        .part-chapters li {
+            padding: 0.75rem 0;
+            border-bottom: 1px dashed var(--parchment-dark);
+        }
+        
+        .part-chapters li:last-child {
+            border-bottom: none;
+        }
+        
+        .part-link {
+            display: inline-block;
+            margin-top: 1rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--blood-red);
+            color: var(--gold-light);
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .part-link:hover {
+            background: var(--blood-red-dark);
+            transform: translateX(5px);
+        }
+        
+        /* === FRAGMENTS PREVIEW === */
+        .fragments-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        
+        .fragment-example {
+            background: var(--parchment-dark);
+            padding: 1rem;
+            border-left: 3px solid var(--blood-red);
+            border-radius: 4px;
+        }
+        
+        .fragment-example h4 {
+            color: var(--blood-red-dark);
+            font-size: 1rem;
+            margin: 0 0 0.5rem 0;
+        }
+        
+        .fragment-example p {
+            margin: 0;
+            font-size: 0.9rem;
+            font-style: italic;
+            color: var(--ink-gray);
+        }
+        
+        /* === CAMPAIGN TEASER === */
+        .campaign-teaser {
+            background: linear-gradient(135deg, rgba(139,0,0,0.1) 0%, rgba(139,0,0,0.05) 100%);
+            padding: 1.5rem;
+            border-left: 4px solid var(--blood-red);
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+        
+        .teaser-text {
+            margin: 0;
+            font-size: 1.125rem;
+            line-height: 1.7;
+            color: var(--ink-black);
+        }
+        
+        /* === TABLES SHOWCASE === */
+        .tables-showcase {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin: 1rem 0;
+        }
+        
+        .table-badge {
+            background: var(--gold);
+            color: var(--ink-black);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.875rem;
+        }
+        
+        /* === APPENDICES GRID === */
+        .appendices-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .appendix-card {
+            background: var(--parchment);
+            padding: 1.5rem;
+            border: 2px solid var(--gold-dark);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .appendix-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px var(--shadow);
+        }
+        
+        .appendix-card.highlight {
+            border: 3px solid var(--blood-red);
+            background: linear-gradient(135deg, var(--parchment) 0%, var(--parchment-dark) 100%);
+        }
+        
+        .appendix-card h3 {
+            margin: 0 0 1rem 0;
+            font-size: 1.25rem;
+        }
+        
+        .appendix-card p {
+            margin: 0 0 1rem 0;
+            font-size: 0.95rem;
+            text-align: left;
+        }
+        
+        .appendix-card a {
+            color: var(--blood-red);
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .appendix-card a:hover {
+            color: var(--blood-red-dark);
+        }
+        
+        .highlight-link {
+            background: var(--blood-red);
+            color: var(--gold-light) !important;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+        }
+        
+        .highlight-link:hover {
+            background: var(--blood-red-dark) !important;
+        }
+        
+        /* === FINAL CTA === */
+        .final-cta {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: linear-gradient(135deg, var(--parchment-dark) 0%, var(--parchment) 100%);
+            border-radius: 12px;
+            margin: 3rem 0;
+            border: 3px double var(--gold);
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        
+        .cta-button.primary {
+            background: var(--blood-red);
+            color: var(--gold-light);
+        }
+        
+        .cta-button.primary:hover {
+            background: var(--blood-red-dark);
+        }
+        
+        .cta-button.secondary {
+            background: var(--gold);
+            color: var(--ink-black);
+        }
+        
+        .cta-button.secondary:hover {
+            background: var(--gold-dark);
+        }
+        
+        .cta-button.tertiary {
+            background: var(--parchment-dark);
+            color: var(--blood-red);
+            border: 2px solid var(--blood-red);
+        }
+        
+        .cta-button.tertiary:hover {
+            background: var(--blood-red);
+            color: var(--gold-light);
+        }
+        
+        /* === RESPONSIVE === */
+        @media (max-width: 768px) {
+            .hero-title-main {
+                font-size: 2.5rem;
+            }
+            
+            .hero-title-sub {
+                font-size: 1.25rem;
+            }
+            
+            .hero-stats {
+                gap: 1.5rem;
+            }
+            
+            .stat-number {
+                font-size: 2rem;
+            }
+        }
+    </style>
+    
+</body>
+</html>
